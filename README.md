@@ -1,5 +1,5 @@
 
-**  what it is: **
+**What it is:**
 
 This is supposed to be an tool for debugging, testing out your code behave as you want it to behave. Also an thing that can be beneicial is that it is comments writing more detail of how the variable is in the code.
 
