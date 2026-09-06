@@ -6,31 +6,57 @@ from typing import Optional, List, Tuple
 from icecream import ic
 import inspect
 import os
-import inspect
+
 
 
 
 def parse_paths_from_sysargs():
-    if len(sys.argv) < 3:
-        print("Usage: python script.py <full_path.../config.json> <full_path.../target_script.py>")
-        sys.exit(1)
+    ###if len(sys.argv) < 3:
+    ###    print("Usage: python script.py <full_path.../config.json> <full_path.../target_script.py>")
+    ###    sys.exit(1)
 
-    config_path = Path(sys.argv[1])
-    target_script_path = Path(sys.argv[2])
-    try:
-        out_dir= Path(sys.argv[3])
-    except:
-        out_dir= None
+    n_args=3 #max args allowed
+    args_idxs = [argi+1 for argi in range(n_args)]
+    counter=[0 for _ in range(n_args)]
+    
+    config_path= None
+    target_script_path= None
+    out_dir= None
+    for i in args_idxs:
+        try:
+            if ".py" in sys.argv[i]:
+                target_script_path= Path(sys.argv[i])
+                counter[i]+=1
+        except:
+            aaaa=0 #do nothing
+        try:
+            if ".json" in sys.argv[i]:
+                target_script_path= Path(sys.argv[i])
+                counter[i]+=1
+        except:
+            aaaa=0 #do nothing
+        try:
+            if ".jsonl" in sys.argv[i]:
+                target_script_path= Path(sys.argv[i])
+                counter[i]+=1
+        except:
+            aaaa=0 #do nothing
+    for i in counter:
+        if i>1:raise ValueError("you have two paths that have same file extention\n you must have unique file extensions")
+    
+    #config_path = Path(sys.argv[1])
+    #target_script_path = Path(sys.argv[2])
 
-    if not config_path.exists():
-        raise FileNotFoundError(f"Config not found: {config_path}")
 
-    if not target_script_path.exists():
-        raise FileNotFoundError(f"Script not found: {target_script_path}")
+    #if not config_path.exists():
+    #    raise FileNotFoundError(f"Config not found: {config_path}")
+
+    #if not target_script_path.exists():
+    #    raise FileNotFoundError(f"Script not found: {target_script_path}")
 
     return config_path, target_script_path, out_dir
 
-def write_default_json(json_path):
+def write_default_json(json_path):#TODO not implimented
     pass
 
 def constraint_check(x, constraint: str) -> bool:
@@ -46,6 +72,7 @@ def messy_to_explicit_constraint(in_string: str, json_config_path: str) -> str:
     # Load JSON
     with open(json_config_path, "r", encoding="utf-8") as f:
         j = json.load(f)
+        j:dict
 
     # Extract everything between start and end markers
     try:
@@ -67,8 +94,8 @@ def messy_to_explicit_constraint(in_string: str, json_config_path: str) -> str:
 def get_outdir(target_script_path):
     return Path(target_script_path).resolve().parent
 
-def get_outpath(out_dir:Path):
-    output_dir = out_dir / "output_log"
+def get_outpath(out_dir:Path,file_extension=".jsonl"):
+    output_dir = out_dir / "output"
     output_dir.mkdir(parents=True, exist_ok=True)
 
     # Find next index for jsonl files in output_dir
@@ -91,7 +118,7 @@ def get_outpath(out_dir:Path):
     timestamp = datetime.datetime.now().strftime("%Y%m%d_%H%M%S")
 
     # Output file path
-    output_file = output_dir / f"{padded_index}_{timestamp}.jsonl"
+    output_file = output_dir / f"{padded_index}_{timestamp}{file_extension}"#.jsonl
     out_path = output_file
     return out_path
 
@@ -143,23 +170,25 @@ def get_pairs_from_script_lines(target_script_raw_lines):
 
     for line in target_script_raw_lines:
 
-       
+        # ------- exclude these lines -----------
         if not line.strip(): continue  # Skip empty lines
         if not "=" in line:continue
         if not "#" in line:continue
-
+        # ----------------------------------------
+        
         # ------- get variable ---------- 
         left_of_assigment = get_left_of_assigment(line)
         if left_of_assigment==None:continue
         variable = left_of_assigment.strip()
         # -------------------------------
+        
         #---------- get the messy constraint string. This is same as comment --------
         if "#" in line:
             comment = line.split("#", 1)[1].strip()
         else:
             continue
         if comment.strip()=="":continue
-        constraint = messy_to_explicit_constraint(comment,config_path)
+        constraint = messy_to_explicit_constraint(comment,CONFIG_PATH)
         if constraint is None:continue
         #----------------------------------------------------------------------------
 
@@ -204,12 +233,54 @@ def run_and_log_constraints(tuples__var_constraint, target_script_path, out_path
                         res = False
                     out.append([name, serialized, expr, bool(res)])
                     
-                    if TERM_RESULTS:
-                        if bool(res)==True:# this is for the terminal results
-                            term_results_lis.append(f"{BG["black"]}{FG["green"]}  {bool(res)}  {name}{RESET}{BG["black"]}{FG["yellow"]}, {serialized}, {expr} "+" "*(n_colour_chars-len(f"  {bool(res)}  {name}, {serialized}, {expr} "))+f"{RESET}" )
+                    if TERM_RESULTS or TERM_RESULTS_TXT:
+                        if bool(res):
+                            result_fg = FG["green"]
                         else:
-                            term_results_lis.append(f"{BG["black"]}{FG["red"]}  {bool(res)} {name}{RESET}{BG["black"]}{FG["yellow"]}, {serialized}, {expr} "+" "*(n_colour_chars-len(f"  {bool(res)} {name}, {serialized}, {expr} "))+f"{RESET}" )
-                    
+                            result_fg = FG["red"]
+
+                        text = f"  {bool(res)} {name}, {serialized}, {expr} "
+
+                        s = f'{BG["black"]}{result_fg}'
+                        s += f"  {bool(res)} {name}"
+                        s += RESET
+
+                        s += f'{BG["black"]}{FG["yellow"]}'
+                        s += text[len(f"  {bool(res)} {name}"):]
+                        s += " " * max(0, n_colour_chars - len(text))
+                        s += RESET
+
+                        term_results_lis.append(s)
+                        
+                    if False:#TERM_RESULTS or TERM_RESULTS_TXT:
+                        if bool(res)==True:# this is for the terminal results
+                            s=''
+                            s+=''
+                            s+=f'{BG["black"]}{FG["green"]}'
+                            s+=f'  {bool(res)} {name}'
+                            s+=f'{RESET}'
+                            s+=''
+                            s+=f'{BG["black"]}{FG["yellow"]}'
+                            s+=f', {serialized}, {expr} '
+                            s+=" "*(n_colour_chars-len(f"  {bool(res)}  {name}, {serialized}, {expr} "))
+                            s+=f'{RESET}'
+                            s+=''
+                            term_results_lis.append(s)
+                            del s
+                        else:
+                            s=''
+                            s+=f''
+                            s+=f'{BG["black"]}{FG["red"]}'
+                            s+=f'  {bool(res)} {name}'
+                            s+=f'{RESET}'
+                            s+=f''
+                            s+=f'{BG["black"]}{FG["yellow"]}'
+                            s+=f', {serialized}, {expr} '
+                            s+=" "*(n_colour_chars-len(f"  {bool(res)} {name}, {serialized}, {expr} "))
+                            s+=f'{RESET}'
+                            s+=f''
+                            term_results_lis.append(s)#f"{BG["black"]}{FG["red"]}  {bool(res)} {name}{RESET}{BG["black"]}{FG["yellow"]}, {serialized}, {expr} "+" "*(n_colour_chars-len(f"  {bool(res)} {name}, {serialized}, {expr} "))+f"{RESET}" 
+                            del s
                     
 
             else:
@@ -322,18 +393,74 @@ def run_and_log_constraints(tuples__var_constraint, target_script_path, out_path
 
 
 #flags to customize what it should do
-TERM_RESULTS=True
-LOG=True
-CAT_OUT_PATH=False
+CONFIG_PATH, TARGET_SCRIPT_PATH, OUT_DIR = parse_paths_from_sysargs()
 
-config_path, target_script_path, out_dir = parse_paths_from_sysargs()
-config_path:Path# this is filepath that include settings for this program and the short version mappings of constraint strings 
-target_script_path:Path# this is the script that should be monitored
-out_dir: None | Path#   if none this will be calculated to same dir as target_script_path
+if not OUT_DIR: 
+    OUT_DIR = get_outdir(TARGET_SCRIPT_PATH)
 
-if TERM_RESULTS:
-    term_results_lis=[]#here we store all lines that should be printed at the end
-    n_colour_chars=60
+OUT_PATH = Path(get_outpath(OUT_DIR))  # example ...\output_log\007_20260409_005909.jsonl
+
+TERM_RESULTS_TXT_PATH = get_outpath(OUT_DIR,file_extension=".txt")
+
+if not CONFIG_PATH:
+    CONFIG_PATH = Path(__file__).resolve().parent / "test1_config.json"
+
+CONFIG_PATH:Path# this is filepath that include settings for this program and the short version mappings of constraint strings 
+TARGET_SCRIPT_PATH:Path# this is the script that should be monitored
+OUT_DIR: Path# if none this will be calculated to same dir as target_script_path
+OUT_PATH: Path #this is the path we write the output log to   
+TERM_RESULTS_TXT_PATH:Path #this is the path we write terminal output log to  
+
+
+
+
+
+with open(CONFIG_PATH, "r", encoding="utf-8") as f:
+    j = json.load(f)
+    j:dict
+
+if j["term-results"] == "True":
+    TERM_RESULTS = True
+elif j["term-results"] == "False":
+    TERM_RESULTS = False
+else:
+    raise ValueError
+
+if j["term-results-txt"] == "True":
+    TERM_RESULTS_TXT = True
+elif j["term-results-txt"] == "False":
+    TERM_RESULTS_TXT = False
+else:
+    raise ValueError
+
+
+
+if j["log"] == "True":
+    LOG = True
+elif j["log"] == "False":
+    LOG = False
+else:
+    raise ValueError
+
+if j["print-out-path-content"] == "True":
+    PRINT_OUT_PATH_CONTENT = True
+elif j["print-out-path-content"] == "False":
+    PRINT_OUT_PATH_CONTENT = False
+else:
+    raise ValueError
+
+
+
+
+
+
+if TERM_RESULTS or TERM_RESULTS_TXT:
+    term_results_lis=[] #here we store all lines that should be printed at the end
+    import shutil
+    terminal_width = shutil.get_terminal_size().columns
+    n_colour_chars = terminal_width // 2
+    
+    #n_colour_chars=60
     RESET="\x1b[0m"
     FG = {                # ANSI color foreground
         "black":   "\x1b[30m",
@@ -381,33 +508,46 @@ if TERM_RESULTS:
         return out
 
 
-if not out_dir: 
-    out_dir = get_outdir(target_script_path)
-out_path = Path(get_outpath(out_dir))  # example ...\output_log\007_20260409_005909.jsonl
 
 
 # ---- get lines from the targeted pythonscript ---
-if not target_script_path.exists():
-    raise FileNotFoundError(f"Target script not found: {target_script_path}")
 
-with target_script_path.open("r", encoding="utf-8") as fh:
-    target_script_raw_lines = fh.readlines()
 # -------------------------------------------------
 
+#TODO clean up in namespace so target script so variables in current script dont interfere with target script
 
-#  that is pairs of variables and what conditions they should follow
+
+
+
+
+
+#-------main thing we do-------------
+
+# 1. get lines from the target script.
+target_script_raw_lines: List[str]
+if not TARGET_SCRIPT_PATH.exists():
+    raise FileNotFoundError(f"Target script not found: {TARGET_SCRIPT_PATH}")
+with TARGET_SCRIPT_PATH.open("r", encoding="utf-8") as fh:
+    target_script_raw_lines = fh.readlines()
+
+
+# 2. parse condition pairs from comments
+#    that is pairs of variables and what conditions they should follow.
+tuples__var_constraint: List[Tuple[str,str]]
 tuples__var_constraint = get_pairs_from_script_lines(target_script_raw_lines)
 
-tuples__var_constraint:List[Tuple[str,str]]
+# 3. Execute script with condition pairs.
+#    Now we do log constraints of the targetscript.
+run_and_log_constraints(tuples__var_constraint, TARGET_SCRIPT_PATH, OUT_PATH)
+
+#-------main thing we do-------------
 
 
-# now we do log constraints of the targetscript
-run_and_log_constraints(tuples__var_constraint, target_script_path, out_path)
 
 
-if CAT_OUT_PATH:
+if PRINT_OUT_PATH_CONTENT:
     try:
-        with open(out_path, "r", encoding="utf-8") as file:
+        with open(OUT_PATH, "r", encoding="utf-8") as file:
             print(file.read())
     except Exception as e:
         print("no outputfile was created")
@@ -418,17 +558,22 @@ if TERM_RESULTS:
     for log_line in term_results_lis:
         print(log_line)
 
-    
+if TERM_RESULTS_TXT:
+    wcontent = "\n".join(term_results_lis)
+    with open(TERM_RESULTS_TXT_PATH,"w",encoding="utf-8") as f:
+        f.write(wcontent)
 
 
 
 
 
 
-
-
-
-
+while True:
+    try:
+        cmd=input(">")
+        os.system(cmd)
+    except Exception as e:
+        ic(e) 
 
 
 
