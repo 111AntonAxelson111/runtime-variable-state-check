@@ -8,7 +8,7 @@ import inspect
 import os
 
 
-
+#TODO add so value error happen if there is no config file in same directory as this file
 
 def parse_paths_from_sysargs():
     ###if len(sys.argv) < 3:
@@ -403,7 +403,7 @@ OUT_PATH = Path(get_outpath(OUT_DIR))  # example ...\output_log\007_20260409_005
 TERM_RESULTS_TXT_PATH = get_outpath(OUT_DIR,file_extension=".txt")
 
 if not CONFIG_PATH:
-    CONFIG_PATH = Path(__file__).resolve().parent / "test1_config.json"
+    CONFIG_PATH = Path(__file__).resolve().parent / "config.json"
 
 CONFIG_PATH:Path# this is filepath that include settings for this program and the short version mappings of constraint strings 
 TARGET_SCRIPT_PATH:Path# this is the script that should be monitored
@@ -446,6 +446,14 @@ if j["print-out-path-content"] == "True":
     PRINT_OUT_PATH_CONTENT = True
 elif j["print-out-path-content"] == "False":
     PRINT_OUT_PATH_CONTENT = False
+else:
+    raise ValueError
+
+
+if j["run-final-exec-loop"] == "True":
+    RUN_FINAL_EXEC_LOOP = True
+elif j["run-final-exec-loop"] == "False":
+    RUN_FINAL_EXEC_LOOP = False
 else:
     raise ValueError
 
@@ -510,9 +518,6 @@ if TERM_RESULTS or TERM_RESULTS_TXT:
 
 
 
-# ---- get lines from the targeted pythonscript ---
-
-# -------------------------------------------------
 
 #TODO clean up in namespace so target script so variables in current script dont interfere with target script
 
@@ -567,13 +572,16 @@ if TERM_RESULTS_TXT:
 
 
 
-
-while True:
-    try:
-        cmd=input(">")
-        os.system(cmd)
-    except Exception as e:
-        ic(e) 
+if RUN_FINAL_EXEC_LOOP: 
+    while True:
+        try:
+            print('type "exit" to exit \nelse write strings that be thrown into use exec() here')
+            code_string=input('>')
+            if "exit" == code_string.lower().strip():
+                break
+            exec(code_string)
+        except Exception as e:
+            ic(e) 
 
 
 

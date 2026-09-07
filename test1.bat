@@ -1,1 +1,0 @@
-python ".\runtime_comment_validator.py" ".\test1_config.json" ".\test1_target_script.py" 

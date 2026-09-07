@@ -1,0 +1,579 @@
+[40m[33m                                        [0m
+
+
+[40m[33m                                        [0m
+[40m[33m line number 3                          [0m
+[40m[33m                                        [0m
+[40m[33m Locals:                                [0m
+[40m[33m                                        [0m
+[40m[33m Globals:                               [0m
+[40m[33m                                        [0m
+
+
+[40m[33m                                        [0m
+[40m[33m line number 17                         [0m
+[40m[33m                                        [0m
+[40m[33m Locals:                                [0m
+[40m[33m                                        [0m
+[40m[33m Globals:                               [0m
+[40m[33m                                        [0m
+
+
+[40m[33m                                        [0m
+[40m[33m line number 18                         [0m
+[40m[33m                                        [0m
+[40m[33m Locals:                                [0m
+[40m[32m  True a0[0m[40m[33m, 0, isinstance(x, int)        [0m
+[40m[33m                                        [0m
+[40m[33m Globals:                               [0m
+[40m[32m  True a0[0m[40m[33m, 0, isinstance(x, int)        [0m
+[40m[33m                                        [0m
+
+
+[40m[33m                                        [0m
+[40m[33m line number 19                         [0m
+[40m[33m                                        [0m
+[40m[33m Locals:                                [0m
+[40m[32m  True a0[0m[40m[33m, 1, isinstance(x, int)        [0m
+[40m[33m                                        [0m
+[40m[33m Globals:                               [0m
+[40m[32m  True a0[0m[40m[33m, 1, isinstance(x, int)        [0m
+[40m[33m                                        [0m
+
+
+[40m[33m                                        [0m
+[40m[33m line number 20                         [0m
+[40m[33m                                        [0m
+[40m[33m Locals:                                [0m
+[40m[31m  False a0[0m[40m[33m, 2.0, isinstance(x, int)     [0m
+[40m[33m                                        [0m
+[40m[33m Globals:                               [0m
+[40m[31m  False a0[0m[40m[33m, 2.0, isinstance(x, int)     [0m
+[40m[33m                                        [0m
+
+
+[40m[33m                                        [0m
+[40m[33m line number 21                         [0m
+[40m[33m                                        [0m
+[40m[33m Locals:                                [0m
+[40m[31m  False a0[0m[40m[33m, 3.0, isinstance(x, int)     [0m
+[40m[33m                                        [0m
+[40m[33m Globals:                               [0m
+[40m[31m  False a0[0m[40m[33m, 3.0, isinstance(x, int)     [0m
+[40m[33m                                        [0m
+
+
+[40m[33m                                        [0m
+[40m[33m line number 22                         [0m
+[40m[33m                                        [0m
+[40m[33m Locals:                                [0m
+[40m[31m  False a0[0m[40m[33m, 4.0, isinstance(x, int)     [0m
+[40m[33m                                        [0m
+[40m[33m Globals:                               [0m
+[40m[31m  False a0[0m[40m[33m, 4.0, isinstance(x, int)     [0m
+[40m[33m                                        [0m
+
+
+[40m[33m                                        [0m
+[40m[33m line number 24                         [0m
+[40m[33m                                        [0m
+[40m[33m Locals:                                [0m
+[40m[31m  False a0[0m[40m[33m, 5.0, isinstance(x, int)     [0m
+[40m[33m                                        [0m
+[40m[33m Globals:                               [0m
+[40m[31m  False a0[0m[40m[33m, 5.0, isinstance(x, int)     [0m
+[40m[33m                                        [0m
+
+
+[40m[33m                                        [0m
+[40m[33m line number 25                         [0m
+[40m[33m                                        [0m
+[40m[33m Locals:                                [0m
+[40m[31m  False a0[0m[40m[33m, 5.0, isinstance(x, int)     [0m
+[40m[31m  False a1[0m[40m[33m, 0, (isinstance(x,int) and x>4) [0m
+[40m[33m                                        [0m
+[40m[33m Globals:                               [0m
+[40m[31m  False a0[0m[40m[33m, 5.0, isinstance(x, int)     [0m
+[40m[31m  False a1[0m[40m[33m, 0, (isinstance(x,int) and x>4) [0m
+[40m[33m                                        [0m
+
+
+[40m[33m                                        [0m
+[40m[33m line number 26                         [0m
+[40m[33m                                        [0m
+[40m[33m Locals:                                [0m
+[40m[31m  False a0[0m[40m[33m, 5.0, isinstance(x, int)     [0m
+[40m[31m  False a1[0m[40m[33m, 1, (isinstance(x,int) and x>4) [0m
+[40m[33m                                        [0m
+[40m[33m Globals:                               [0m
+[40m[31m  False a0[0m[40m[33m, 5.0, isinstance(x, int)     [0m
+[40m[31m  False a1[0m[40m[33m, 1, (isinstance(x,int) and x>4) [0m
+[40m[33m                                        [0m
+
+
+[40m[33m                                        [0m
+[40m[33m line number 27                         [0m
+[40m[33m                                        [0m
+[40m[33m Locals:                                [0m
+[40m[31m  False a0[0m[40m[33m, 5.0, isinstance(x, int)     [0m
+[40m[31m  False a1[0m[40m[33m, 2, (isinstance(x,int) and x>4) [0m
+[40m[33m                                        [0m
+[40m[33m Globals:                               [0m
+[40m[31m  False a0[0m[40m[33m, 5.0, isinstance(x, int)     [0m
+[40m[31m  False a1[0m[40m[33m, 2, (isinstance(x,int) and x>4) [0m
+[40m[33m                                        [0m
+
+
+[40m[33m                                        [0m
+[40m[33m line number 28                         [0m
+[40m[33m                                        [0m
+[40m[33m Locals:                                [0m
+[40m[31m  False a0[0m[40m[33m, 5.0, isinstance(x, int)     [0m
+[40m[31m  False a1[0m[40m[33m, 3, (isinstance(x,int) and x>4) [0m
+[40m[33m                                        [0m
+[40m[33m Globals:                               [0m
+[40m[31m  False a0[0m[40m[33m, 5.0, isinstance(x, int)     [0m
+[40m[31m  False a1[0m[40m[33m, 3, (isinstance(x,int) and x>4) [0m
+[40m[33m                                        [0m
+
+
+[40m[33m                                        [0m
+[40m[33m line number 29                         [0m
+[40m[33m                                        [0m
+[40m[33m Locals:                                [0m
+[40m[31m  False a0[0m[40m[33m, 5.0, isinstance(x, int)     [0m
+[40m[31m  False a1[0m[40m[33m, 4, (isinstance(x,int) and x>4) [0m
+[40m[33m                                        [0m
+[40m[33m Globals:                               [0m
+[40m[31m  False a0[0m[40m[33m, 5.0, isinstance(x, int)     [0m
+[40m[31m  False a1[0m[40m[33m, 4, (isinstance(x,int) and x>4) [0m
+[40m[33m                                        [0m
+
+
+[40m[33m                                        [0m
+[40m[33m line number 31                         [0m
+[40m[33m                                        [0m
+[40m[33m Locals:                                [0m
+[40m[31m  False a0[0m[40m[33m, 5.0, isinstance(x, int)     [0m
+[40m[32m  True a1[0m[40m[33m, 5, (isinstance(x,int) and x>4) [0m
+[40m[33m                                        [0m
+[40m[33m Globals:                               [0m
+[40m[31m  False a0[0m[40m[33m, 5.0, isinstance(x, int)     [0m
+[40m[32m  True a1[0m[40m[33m, 5, (isinstance(x,int) and x>4) [0m
+[40m[33m                                        [0m
+
+
+[40m[33m                                        [0m
+[40m[33m line number 33                         [0m
+[40m[33m                                        [0m
+[40m[33m Locals:                                [0m
+[40m[31m  False a0[0m[40m[33m, 5.0, isinstance(x, int)     [0m
+[40m[32m  True a1[0m[40m[33m, 5, (isinstance(x,int) and x>4) [0m
+[40m[33m                                        [0m
+[40m[33m Globals:                               [0m
+[40m[31m  False a0[0m[40m[33m, 5.0, isinstance(x, int)     [0m
+[40m[32m  True a1[0m[40m[33m, 5, (isinstance(x,int) and x>4) [0m
+[40m[33m                                        [0m
+
+
+[40m[33m                                        [0m
+[40m[33m line number 4                          [0m
+[40m[33m                                        [0m
+[40m[33m Locals:                                [0m
+[40m[33m                                        [0m
+[40m[33m Globals:                               [0m
+[40m[31m  False a0[0m[40m[33m, 5.0, isinstance(x, int)     [0m
+[40m[32m  True a1[0m[40m[33m, 5, (isinstance(x,int) and x>4) [0m
+[40m[33m                                        [0m
+
+
+[40m[33m                                        [0m
+[40m[33m line number 5                          [0m
+[40m[33m                                        [0m
+[40m[33m Locals:                                [0m
+[40m[33m                                        [0m
+[40m[33m Globals:                               [0m
+[40m[31m  False a0[0m[40m[33m, 5.0, isinstance(x, int)     [0m
+[40m[32m  True a1[0m[40m[33m, 5, (isinstance(x,int) and x>4) [0m
+[40m[33m                                        [0m
+
+
+[40m[33m                                        [0m
+[40m[33m line number 6                          [0m
+[40m[33m                                        [0m
+[40m[33m Locals:                                [0m
+[40m[33m                                        [0m
+[40m[33m Globals:                               [0m
+[40m[31m  False a0[0m[40m[33m, 5.0, isinstance(x, int)     [0m
+[40m[32m  True a1[0m[40m[33m, 5, (isinstance(x,int) and x>4) [0m
+[40m[33m                                        [0m
+
+
+[40m[33m                                        [0m
+[40m[33m line number 8                          [0m
+[40m[33m                                        [0m
+[40m[33m Locals:                                [0m
+[40m[33m                                        [0m
+[40m[33m Globals:                               [0m
+[40m[31m  False a0[0m[40m[33m, 5.0, isinstance(x, int)     [0m
+[40m[32m  True a1[0m[40m[33m, 5, (isinstance(x,int) and x>4) [0m
+[40m[33m                                        [0m
+
+
+[40m[33m                                        [0m
+[40m[33m line number 9                          [0m
+[40m[33m                                        [0m
+[40m[33m Locals:                                [0m
+[40m[33m                                        [0m
+[40m[33m Globals:                               [0m
+[40m[31m  False a0[0m[40m[33m, 5.0, isinstance(x, int)     [0m
+[40m[32m  True a1[0m[40m[33m, 5, (isinstance(x,int) and x>4) [0m
+[40m[33m                                        [0m
+
+
+[40m[33m                                        [0m
+[40m[33m line number 10                         [0m
+[40m[33m                                        [0m
+[40m[33m Locals:                                [0m
+[40m[33m                                        [0m
+[40m[33m Globals:                               [0m
+[40m[31m  False a0[0m[40m[33m, 5.0, isinstance(x, int)     [0m
+[40m[32m  True a1[0m[40m[33m, 5, (isinstance(x,int) and x>4) [0m
+[40m[33m                                        [0m
+
+
+[40m[33m                                        [0m
+[40m[33m line number 12                         [0m
+[40m[33m                                        [0m
+[40m[33m Locals:                                [0m
+[40m[33m                                        [0m
+[40m[33m Globals:                               [0m
+[40m[31m  False a0[0m[40m[33m, 5.0, isinstance(x, int)     [0m
+[40m[32m  True a1[0m[40m[33m, 5, (isinstance(x,int) and x>4) [0m
+[40m[33m                                        [0m
+
+
+[40m[33m                                        [0m
+[40m[33m line number 13                         [0m
+[40m[33m                                        [0m
+[40m[33m Locals:                                [0m
+[40m[33m                                        [0m
+[40m[33m Globals:                               [0m
+[40m[31m  False a0[0m[40m[33m, 5.0, isinstance(x, int)     [0m
+[40m[32m  True a1[0m[40m[33m, 5, (isinstance(x,int) and x>4) [0m
+[40m[33m                                        [0m
+
+
+[40m[33m                                        [0m
+[40m[33m line number 15                         [0m
+[40m[33m                                        [0m
+[40m[33m Locals:                                [0m
+[40m[33m                                        [0m
+[40m[33m Globals:                               [0m
+[40m[31m  False a0[0m[40m[33m, 5.0, isinstance(x, int)     [0m
+[40m[32m  True a1[0m[40m[33m, 5, (isinstance(x,int) and x>4) [0m
+[40m[33m                                        [0m
+
+
+[40m[33m                                        [0m
+[40m[33m line number 35                         [0m
+[40m[33m                                        [0m
+[40m[33m Locals:                                [0m
+[40m[31m  False a0[0m[40m[33m, 5.0, isinstance(x, int)     [0m
+[40m[32m  True a1[0m[40m[33m, 5, (isinstance(x,int) and x>4) [0m
+[40m[31m  False sista[0m[40m[33m, 5, x > 5                 [0m
+[40m[33m                                        [0m
+[40m[33m Globals:                               [0m
+[40m[31m  False a0[0m[40m[33m, 5.0, isinstance(x, int)     [0m
+[40m[32m  True a1[0m[40m[33m, 5, (isinstance(x,int) and x>4) [0m
+[40m[31m  False sista[0m[40m[33m, 5, x > 5                 [0m
+[40m[33m                                        [0m
+
+
+[40m[33m                                        [0m
+[40m[33m line number 36                         [0m
+[40m[33m                                        [0m
+[40m[33m Locals:                                [0m
+[40m[31m  False a0[0m[40m[33m, 5.0, isinstance(x, int)     [0m
+[40m[32m  True a1[0m[40m[33m, 5, (isinstance(x,int) and x>4) [0m
+[40m[32m  True sista[0m[40m[33m, 6, x > 5                  [0m
+[40m[33m                                        [0m
+[40m[33m Globals:                               [0m
+[40m[31m  False a0[0m[40m[33m, 5.0, isinstance(x, int)     [0m
+[40m[32m  True a1[0m[40m[33m, 5, (isinstance(x,int) and x>4) [0m
+[40m[32m  True sista[0m[40m[33m, 6, x > 5                  [0m
+[40m[33m                                        [0m
+
+
+[40m[33m                                        [0m
+[40m[33m line number 37                         [0m
+[40m[33m                                        [0m
+[40m[33m Locals:                                [0m
+[40m[31m  False a0[0m[40m[33m, 5.0, isinstance(x, int)     [0m
+[40m[32m  True a1[0m[40m[33m, 5, (isinstance(x,int) and x>4) [0m
+[40m[32m  True sista[0m[40m[33m, 7, x > 5                  [0m
+[40m[33m                                        [0m
+[40m[33m Globals:                               [0m
+[40m[31m  False a0[0m[40m[33m, 5.0, isinstance(x, int)     [0m
+[40m[32m  True a1[0m[40m[33m, 5, (isinstance(x,int) and x>4) [0m
+[40m[32m  True sista[0m[40m[33m, 7, x > 5                  [0m
+[40m[33m                                        [0m
+
+
+[40m[33m                                        [0m
+[40m[33m line number 42                         [0m
+[40m[33m                                        [0m
+[40m[33m Locals:                                [0m
+[40m[31m  False a0[0m[40m[33m, 5.0, isinstance(x, int)     [0m
+[40m[32m  True a1[0m[40m[33m, 5, (isinstance(x,int) and x>4) [0m
+[40m[32m  True sista[0m[40m[33m, 8, x > 5                  [0m
+[40m[33m                                        [0m
+[40m[33m Globals:                               [0m
+[40m[31m  False a0[0m[40m[33m, 5.0, isinstance(x, int)     [0m
+[40m[32m  True a1[0m[40m[33m, 5, (isinstance(x,int) and x>4) [0m
+[40m[32m  True sista[0m[40m[33m, 8, x > 5                  [0m
+[40m[33m                                        [0m
+
+
+[40m[33m                                        [0m
+[40m[33m line number 43                         [0m
+[40m[33m                                        [0m
+[40m[33m Locals:                                [0m
+[40m[31m  False a0[0m[40m[33m, 5.0, isinstance(x, int)     [0m
+[40m[32m  True a1[0m[40m[33m, 5, (isinstance(x,int) and x>4) [0m
+[40m[32m  True sista[0m[40m[33m, 8, x > 5                  [0m
+[40m[33m                                        [0m
+[40m[33m Globals:                               [0m
+[40m[31m  False a0[0m[40m[33m, 5.0, isinstance(x, int)     [0m
+[40m[32m  True a1[0m[40m[33m, 5, (isinstance(x,int) and x>4) [0m
+[40m[32m  True sista[0m[40m[33m, 8, x > 5                  [0m
+[40m[33m                                        [0m
+
+
+[40m[33m                                        [0m
+[40m[33m line number 44                         [0m
+[40m[33m                                        [0m
+[40m[33m Locals:                                [0m
+[40m[31m  False a0[0m[40m[33m, 5.0, isinstance(x, int)     [0m
+[40m[32m  True a1[0m[40m[33m, 5, (isinstance(x,int) and x>4) [0m
+[40m[31m  False arr[0m[40m[33m, repr array([1, 2, 3, 4, 5]), sum(x) < 5 [0m
+[40m[31m  False arr[0m[40m[33m, repr array([1, 2, 3, 4, 5]), sum(x) < 14 [0m
+[40m[32m  True arr[0m[40m[33m, repr array([1, 2, 3, 4, 5]), sum(x) < 18 [0m
+[40m[32m  True arr[0m[40m[33m, repr array([1, 2, 3, 4, 5]), sum(x) [0m
+[40m[32m  True sista[0m[40m[33m, 8, x > 5                  [0m
+[40m[33m                                        [0m
+[40m[33m Globals:                               [0m
+[40m[31m  False a0[0m[40m[33m, 5.0, isinstance(x, int)     [0m
+[40m[32m  True a1[0m[40m[33m, 5, (isinstance(x,int) and x>4) [0m
+[40m[31m  False arr[0m[40m[33m, repr array([1, 2, 3, 4, 5]), sum(x) < 5 [0m
+[40m[31m  False arr[0m[40m[33m, repr array([1, 2, 3, 4, 5]), sum(x) < 14 [0m
+[40m[32m  True arr[0m[40m[33m, repr array([1, 2, 3, 4, 5]), sum(x) < 18 [0m
+[40m[32m  True arr[0m[40m[33m, repr array([1, 2, 3, 4, 5]), sum(x) [0m
+[40m[32m  True sista[0m[40m[33m, 8, x > 5                  [0m
+[40m[33m                                        [0m
+
+
+[40m[33m                                        [0m
+[40m[33m line number 45                         [0m
+[40m[33m                                        [0m
+[40m[33m Locals:                                [0m
+[40m[31m  False a0[0m[40m[33m, 5.0, isinstance(x, int)     [0m
+[40m[32m  True a1[0m[40m[33m, 5, (isinstance(x,int) and x>4) [0m
+[40m[31m  False arr[0m[40m[33m, repr array([1, 2, 3, 4, 5]), sum(x) < 5 [0m
+[40m[31m  False arr[0m[40m[33m, repr array([1, 2, 3, 4, 5]), sum(x) < 14 [0m
+[40m[32m  True arr[0m[40m[33m, repr array([1, 2, 3, 4, 5]), sum(x) < 18 [0m
+[40m[32m  True arr[0m[40m[33m, repr array([1, 2, 3, 4, 5]), sum(x) [0m
+[40m[32m  True sista[0m[40m[33m, 8, x > 5                  [0m
+[40m[33m                                        [0m
+[40m[33m Globals:                               [0m
+[40m[31m  False a0[0m[40m[33m, 5.0, isinstance(x, int)     [0m
+[40m[32m  True a1[0m[40m[33m, 5, (isinstance(x,int) and x>4) [0m
+[40m[31m  False arr[0m[40m[33m, repr array([1, 2, 3, 4, 5]), sum(x) < 5 [0m
+[40m[31m  False arr[0m[40m[33m, repr array([1, 2, 3, 4, 5]), sum(x) < 14 [0m
+[40m[32m  True arr[0m[40m[33m, repr array([1, 2, 3, 4, 5]), sum(x) < 18 [0m
+[40m[32m  True arr[0m[40m[33m, repr array([1, 2, 3, 4, 5]), sum(x) [0m
+[40m[32m  True sista[0m[40m[33m, 8, x > 5                  [0m
+[40m[33m                                        [0m
+
+
+[40m[33m                                        [0m
+[40m[33m line number 46                         [0m
+[40m[33m                                        [0m
+[40m[33m Locals:                                [0m
+[40m[31m  False a0[0m[40m[33m, 5.0, isinstance(x, int)     [0m
+[40m[32m  True a1[0m[40m[33m, 5, (isinstance(x,int) and x>4) [0m
+[40m[31m  False arr[0m[40m[33m, repr array([1, 2, 3, 4, 5]), sum(x) < 5 [0m
+[40m[31m  False arr[0m[40m[33m, repr array([1, 2, 3, 4, 5]), sum(x) < 14 [0m
+[40m[32m  True arr[0m[40m[33m, repr array([1, 2, 3, 4, 5]), sum(x) < 18 [0m
+[40m[32m  True arr[0m[40m[33m, repr array([1, 2, 3, 4, 5]), sum(x) [0m
+[40m[32m  True sista[0m[40m[33m, 8, x > 5                  [0m
+[40m[33m                                        [0m
+[40m[33m Globals:                               [0m
+[40m[31m  False a0[0m[40m[33m, 5.0, isinstance(x, int)     [0m
+[40m[32m  True a1[0m[40m[33m, 5, (isinstance(x,int) and x>4) [0m
+[40m[31m  False arr[0m[40m[33m, repr array([1, 2, 3, 4, 5]), sum(x) < 5 [0m
+[40m[31m  False arr[0m[40m[33m, repr array([1, 2, 3, 4, 5]), sum(x) < 14 [0m
+[40m[32m  True arr[0m[40m[33m, repr array([1, 2, 3, 4, 5]), sum(x) < 18 [0m
+[40m[32m  True arr[0m[40m[33m, repr array([1, 2, 3, 4, 5]), sum(x) [0m
+[40m[32m  True sista[0m[40m[33m, 8, x > 5                  [0m
+[40m[33m                                        [0m
+
+
+[40m[33m                                        [0m
+[40m[33m line number 47                         [0m
+[40m[33m                                        [0m
+[40m[33m Locals:                                [0m
+[40m[31m  False a0[0m[40m[33m, 5.0, isinstance(x, int)     [0m
+[40m[32m  True a1[0m[40m[33m, 5, (isinstance(x,int) and x>4) [0m
+[40m[31m  False arr[0m[40m[33m, repr array([100,   2,   3,   4,   5]), sum(x) < 5 [0m
+[40m[31m  False arr[0m[40m[33m, repr array([100,   2,   3,   4,   5]), sum(x) < 14 [0m
+[40m[31m  False arr[0m[40m[33m, repr array([100,   2,   3,   4,   5]), sum(x) < 18 [0m
+[40m[32m  True arr[0m[40m[33m, repr array([100,   2,   3,   4,   5]), sum(x) [0m
+[40m[32m  True sista[0m[40m[33m, 8, x > 5                  [0m
+[40m[33m                                        [0m
+[40m[33m Globals:                               [0m
+[40m[31m  False a0[0m[40m[33m, 5.0, isinstance(x, int)     [0m
+[40m[32m  True a1[0m[40m[33m, 5, (isinstance(x,int) and x>4) [0m
+[40m[31m  False arr[0m[40m[33m, repr array([100,   2,   3,   4,   5]), sum(x) < 5 [0m
+[40m[31m  False arr[0m[40m[33m, repr array([100,   2,   3,   4,   5]), sum(x) < 14 [0m
+[40m[31m  False arr[0m[40m[33m, repr array([100,   2,   3,   4,   5]), sum(x) < 18 [0m
+[40m[32m  True arr[0m[40m[33m, repr array([100,   2,   3,   4,   5]), sum(x) [0m
+[40m[32m  True sista[0m[40m[33m, 8, x > 5                  [0m
+[40m[33m                                        [0m
+
+
+[40m[33m                                        [0m
+[40m[33m line number 48                         [0m
+[40m[33m                                        [0m
+[40m[33m Locals:                                [0m
+[40m[31m  False a0[0m[40m[33m, 5.0, isinstance(x, int)     [0m
+[40m[32m  True a1[0m[40m[33m, 5, (isinstance(x,int) and x>4) [0m
+[40m[31m  False arr[0m[40m[33m, repr array([100,   2,   3,   4,   0]), sum(x) < 5 [0m
+[40m[31m  False arr[0m[40m[33m, repr array([100,   2,   3,   4,   0]), sum(x) < 14 [0m
+[40m[31m  False arr[0m[40m[33m, repr array([100,   2,   3,   4,   0]), sum(x) < 18 [0m
+[40m[32m  True arr[0m[40m[33m, repr array([100,   2,   3,   4,   0]), sum(x) [0m
+[40m[32m  True sista[0m[40m[33m, 8, x > 5                  [0m
+[40m[33m                                        [0m
+[40m[33m Globals:                               [0m
+[40m[31m  False a0[0m[40m[33m, 5.0, isinstance(x, int)     [0m
+[40m[32m  True a1[0m[40m[33m, 5, (isinstance(x,int) and x>4) [0m
+[40m[31m  False arr[0m[40m[33m, repr array([100,   2,   3,   4,   0]), sum(x) < 5 [0m
+[40m[31m  False arr[0m[40m[33m, repr array([100,   2,   3,   4,   0]), sum(x) < 14 [0m
+[40m[31m  False arr[0m[40m[33m, repr array([100,   2,   3,   4,   0]), sum(x) < 18 [0m
+[40m[32m  True arr[0m[40m[33m, repr array([100,   2,   3,   4,   0]), sum(x) [0m
+[40m[32m  True sista[0m[40m[33m, 8, x > 5                  [0m
+[40m[33m                                        [0m
+
+
+[40m[33m                                        [0m
+[40m[33m line number 49                         [0m
+[40m[33m                                        [0m
+[40m[33m Locals:                                [0m
+[40m[31m  False a0[0m[40m[33m, 5.0, isinstance(x, int)     [0m
+[40m[32m  True a1[0m[40m[33m, 5, (isinstance(x,int) and x>4) [0m
+[40m[31m  False arr[0m[40m[33m, repr array([100,   2,   3,   0,   0]), sum(x) < 5 [0m
+[40m[31m  False arr[0m[40m[33m, repr array([100,   2,   3,   0,   0]), sum(x) < 14 [0m
+[40m[31m  False arr[0m[40m[33m, repr array([100,   2,   3,   0,   0]), sum(x) < 18 [0m
+[40m[32m  True arr[0m[40m[33m, repr array([100,   2,   3,   0,   0]), sum(x) [0m
+[40m[32m  True sista[0m[40m[33m, 8, x > 5                  [0m
+[40m[33m                                        [0m
+[40m[33m Globals:                               [0m
+[40m[31m  False a0[0m[40m[33m, 5.0, isinstance(x, int)     [0m
+[40m[32m  True a1[0m[40m[33m, 5, (isinstance(x,int) and x>4) [0m
+[40m[31m  False arr[0m[40m[33m, repr array([100,   2,   3,   0,   0]), sum(x) < 5 [0m
+[40m[31m  False arr[0m[40m[33m, repr array([100,   2,   3,   0,   0]), sum(x) < 14 [0m
+[40m[31m  False arr[0m[40m[33m, repr array([100,   2,   3,   0,   0]), sum(x) < 18 [0m
+[40m[32m  True arr[0m[40m[33m, repr array([100,   2,   3,   0,   0]), sum(x) [0m
+[40m[32m  True sista[0m[40m[33m, 8, x > 5                  [0m
+[40m[33m                                        [0m
+
+
+[40m[33m                                        [0m
+[40m[33m line number 50                         [0m
+[40m[33m                                        [0m
+[40m[33m Locals:                                [0m
+[40m[31m  False a0[0m[40m[33m, 5.0, isinstance(x, int)     [0m
+[40m[32m  True a1[0m[40m[33m, 5, (isinstance(x,int) and x>4) [0m
+[40m[31m  False arr[0m[40m[33m, repr array([100,   2,   0,   0,   0]), sum(x) < 5 [0m
+[40m[31m  False arr[0m[40m[33m, repr array([100,   2,   0,   0,   0]), sum(x) < 14 [0m
+[40m[31m  False arr[0m[40m[33m, repr array([100,   2,   0,   0,   0]), sum(x) < 18 [0m
+[40m[32m  True arr[0m[40m[33m, repr array([100,   2,   0,   0,   0]), sum(x) [0m
+[40m[32m  True sista[0m[40m[33m, 8, x > 5                  [0m
+[40m[33m                                        [0m
+[40m[33m Globals:                               [0m
+[40m[31m  False a0[0m[40m[33m, 5.0, isinstance(x, int)     [0m
+[40m[32m  True a1[0m[40m[33m, 5, (isinstance(x,int) and x>4) [0m
+[40m[31m  False arr[0m[40m[33m, repr array([100,   2,   0,   0,   0]), sum(x) < 5 [0m
+[40m[31m  False arr[0m[40m[33m, repr array([100,   2,   0,   0,   0]), sum(x) < 14 [0m
+[40m[31m  False arr[0m[40m[33m, repr array([100,   2,   0,   0,   0]), sum(x) < 18 [0m
+[40m[32m  True arr[0m[40m[33m, repr array([100,   2,   0,   0,   0]), sum(x) [0m
+[40m[32m  True sista[0m[40m[33m, 8, x > 5                  [0m
+[40m[33m                                        [0m
+
+
+[40m[33m                                        [0m
+[40m[33m line number 51                         [0m
+[40m[33m                                        [0m
+[40m[33m Locals:                                [0m
+[40m[31m  False a0[0m[40m[33m, 5.0, isinstance(x, int)     [0m
+[40m[32m  True a1[0m[40m[33m, 5, (isinstance(x,int) and x>4) [0m
+[40m[31m  False arr[0m[40m[33m, repr array([100,   0,   0,   0,   0]), sum(x) < 5 [0m
+[40m[31m  False arr[0m[40m[33m, repr array([100,   0,   0,   0,   0]), sum(x) < 14 [0m
+[40m[31m  False arr[0m[40m[33m, repr array([100,   0,   0,   0,   0]), sum(x) < 18 [0m
+[40m[32m  True arr[0m[40m[33m, repr array([100,   0,   0,   0,   0]), sum(x) [0m
+[40m[32m  True sista[0m[40m[33m, 8, x > 5                  [0m
+[40m[33m                                        [0m
+[40m[33m Globals:                               [0m
+[40m[31m  False a0[0m[40m[33m, 5.0, isinstance(x, int)     [0m
+[40m[32m  True a1[0m[40m[33m, 5, (isinstance(x,int) and x>4) [0m
+[40m[31m  False arr[0m[40m[33m, repr array([100,   0,   0,   0,   0]), sum(x) < 5 [0m
+[40m[31m  False arr[0m[40m[33m, repr array([100,   0,   0,   0,   0]), sum(x) < 14 [0m
+[40m[31m  False arr[0m[40m[33m, repr array([100,   0,   0,   0,   0]), sum(x) < 18 [0m
+[40m[32m  True arr[0m[40m[33m, repr array([100,   0,   0,   0,   0]), sum(x) [0m
+[40m[32m  True sista[0m[40m[33m, 8, x > 5                  [0m
+[40m[33m                                        [0m
+
+
+[40m[33m                                        [0m
+[40m[33m line number 53                         [0m
+[40m[33m                                        [0m
+[40m[33m Locals:                                [0m
+[40m[31m  False a0[0m[40m[33m, 5.0, isinstance(x, int)     [0m
+[40m[32m  True a1[0m[40m[33m, 5, (isinstance(x,int) and x>4) [0m
+[40m[32m  True arr[0m[40m[33m, repr array([0, 0, 0, 0, 0]), sum(x) < 5 [0m
+[40m[32m  True arr[0m[40m[33m, repr array([0, 0, 0, 0, 0]), sum(x) < 14 [0m
+[40m[32m  True arr[0m[40m[33m, repr array([0, 0, 0, 0, 0]), sum(x) < 18 [0m
+[40m[31m  False arr[0m[40m[33m, repr array([0, 0, 0, 0, 0]), sum(x) [0m
+[40m[32m  True sista[0m[40m[33m, 8, x > 5                  [0m
+[40m[33m                                        [0m
+[40m[33m Globals:                               [0m
+[40m[31m  False a0[0m[40m[33m, 5.0, isinstance(x, int)     [0m
+[40m[32m  True a1[0m[40m[33m, 5, (isinstance(x,int) and x>4) [0m
+[40m[32m  True arr[0m[40m[33m, repr array([0, 0, 0, 0, 0]), sum(x) < 5 [0m
+[40m[32m  True arr[0m[40m[33m, repr array([0, 0, 0, 0, 0]), sum(x) < 14 [0m
+[40m[32m  True arr[0m[40m[33m, repr array([0, 0, 0, 0, 0]), sum(x) < 18 [0m
+[40m[31m  False arr[0m[40m[33m, repr array([0, 0, 0, 0, 0]), sum(x) [0m
+[40m[32m  True sista[0m[40m[33m, 8, x > 5                  [0m
+[40m[33m                                        [0m
+
+
+[40m[33m                                        [0m
+[40m[33m line number 54                         [0m
+[40m[33m                                        [0m
+[40m[33m Locals:                                [0m
+[40m[31m  False a0[0m[40m[33m, 5.0, isinstance(x, int)     [0m
+[40m[32m  True a1[0m[40m[33m, 5, (isinstance(x,int) and x>4) [0m
+[40m[31m  False arr[0m[40m[33m, repr array([1, 2, 3, 4, 5]), sum(x) < 5 [0m
+[40m[31m  False arr[0m[40m[33m, repr array([1, 2, 3, 4, 5]), sum(x) < 14 [0m
+[40m[32m  True arr[0m[40m[33m, repr array([1, 2, 3, 4, 5]), sum(x) < 18 [0m
+[40m[32m  True arr[0m[40m[33m, repr array([1, 2, 3, 4, 5]), sum(x) [0m
+[40m[32m  True sista[0m[40m[33m, 8, x > 5                  [0m
+[40m[33m                                        [0m
+[40m[33m Globals:                               [0m
+[40m[31m  False a0[0m[40m[33m, 5.0, isinstance(x, int)     [0m
+[40m[32m  True a1[0m[40m[33m, 5, (isinstance(x,int) and x>4) [0m
+[40m[31m  False arr[0m[40m[33m, repr array([1, 2, 3, 4, 5]), sum(x) < 5 [0m
+[40m[31m  False arr[0m[40m[33m, repr array([1, 2, 3, 4, 5]), sum(x) < 14 [0m
+[40m[32m  True arr[0m[40m[33m, repr array([1, 2, 3, 4, 5]), sum(x) < 18 [0m
+[40m[32m  True arr[0m[40m[33m, repr array([1, 2, 3, 4, 5]), sum(x) [0m
+[40m[32m  True sista[0m[40m[33m, 8, x > 5                  [0m

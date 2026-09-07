@@ -1,4 +1,11 @@
 {
+    "run-final-exec-loop":"False",
+    "config-path":"test1_config.json",
+    "term-results":"True",
+    "log":"True",
+    "term-results-txt":"True",
+    "print-out-path-content":"False",
+
     "inner-sep":" ",
     "start": "<|",
     "end": "|>",
