@@ -64,11 +64,8 @@ NOTE here we are in terminals working directory of relative_target_file_path.py
 #### **What does the files do**
 
 The important ones are:
-
 runtime_comment_validator.py
-
 config.json
-
 setup.ps1
 
 
